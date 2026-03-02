@@ -1,0 +1,13 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.2, pytest-7.4.0, pluggy-1.6.0 -- D:\projects\v-JianzhangDong_26_03_02\Claude-haiku-4.5\v-JianzhangDong_26_03_02\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\projects\v-JianzhangDong_26_03_02\Claude-haiku-4.5\v-JianzhangDong_26_03_02
+configfile: pyproject.toml
+collecting ... collected 4 items
+
+tests/test_calculator.py::test_add PASSED                                [ 25%]
+tests/test_calculator.py::test_divide PASSED                             [ 50%]
+tests/test_config.py::test_config_requires_env PASSED                    [ 75%]
+tests/test_service.py::test_load_data PASSED                             [100%]
+
+============================== 4 passed in 0.02s ==============================
