@@ -1,0 +1,12 @@
+pyproject.toml
+app/__init__.py
+app/calculator.py
+app/config.py
+app/service.py
+cicd_demo_project.egg-info/PKG-INFO
+cicd_demo_project.egg-info/SOURCES.txt
+cicd_demo_project.egg-info/dependency_links.txt
+cicd_demo_project.egg-info/top_level.txt
+tests/test_calculator.py
+tests/test_config.py
+tests/test_service.py
