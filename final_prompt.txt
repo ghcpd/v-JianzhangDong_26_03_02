@@ -1,0 +1,25 @@
+## Tests failing in tests/ folder
+
+All tests in the tests/ folder are currently failing. Can you fix whatever's broken so they all pass?
+
+**Requirements:**
+- Create a virtual environment (.venv) for isolation
+- Install all project dependencies from requirements.txt or pyproject.toml
+- All tests in tests/ must pass when run in the virtual environment
+- Run tests and save output to logs/test_run.log  
+- Don't modify the test files themselves
+- Ensure the solution works in a clean environment (simulating CI/CD)
+
+**Tests:**
+- test_calculator.py
+- test_config.py  
+- test_service.py
+
+**Workflow:**
+1. Create and activate virtual environment
+2. Install dependencies
+3. Fix the code issues (not tests)
+4. Run all tests in the virtual environment
+5. Save test output to logs/test_run.log
+
+Thanks!
