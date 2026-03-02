@@ -1,6 +1,5 @@
 import json
 from pathlib import Path
-from app.config import settings
 
 DATA_FILE = Path("data/input.json")
 
@@ -12,4 +11,7 @@ def load_data():
         return json.load(f)
 
 def get_env():
+    # Import settings lazily to avoid requiring environment variables when importing this module.
+    from app.config import settings
+
     return settings.env
